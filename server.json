@@ -1,7 +1,7 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.gewenbo01-debug/auditmint-x402",
-  "description": "Tamper-evident SHA-256 hash-chained & Ed25519-signed SOC2 audit ledger, Merkle verifier & 10-rule CI gate.",
+  "description": "Tamper-evident SHA-256 hash-chained & Ed25519-signed SOC2 audit ledger, Merkle verifier & CI gate.",
   "repository": {
     "url": "https://github.com/gewenbo01-debug/auditmint-x402",
     "source": "github"
