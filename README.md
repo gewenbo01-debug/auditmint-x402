@@ -1,4 +1,6 @@
 # AuditMint x402
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-gewenbo01-debug-auditmint-x402-c73f31f4/badge.svg)](https://www.tensorblock.co/mcp/servers/github-gewenbo01-debug-auditmint-x402-c73f31f4)
+
 
 Zero-DB tamper-evident SHA-256 hash-chained & Ed25519-signed SOC2/AI-agent audit ledger, Merkle proof verifier, WorkOS/Pangea TCO calculator & 10-rule compliance CI gate via Base USDC x402 (`$0.002-$0.003`), Streamable HTTP MCP, and zero-network CLI.
 
