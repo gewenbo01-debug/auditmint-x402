@@ -1,0 +1,32 @@
+{
+  "name": "auditmint-x402",
+  "version": "1.0.0",
+  "description": "Zero-DB tamper-evident SHA-256 hash-chained & Ed25519-signed SOC2/AI-agent audit ledger, Merkle proof verifier, WorkOS/Pangea TCO calculator & 10-rule compliance firewall via x402 ($0.002 Base USDC), Streamable HTTP MCP & CLI.",
+  "type": "module",
+  "main": "server.js",
+  "bin": {
+    "auditmint-x402": "./bin/cli.mjs"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test/verify.mjs"
+  },
+  "keywords": [
+    "audit-log",
+    "tamper-evident",
+    "soc2",
+    "hash-chain",
+    "ed25519",
+    "merkle-proof",
+    "workos-alternative",
+    "ai-agent-tools",
+    "mcp",
+    "x402",
+    "base-usdc"
+  ],
+  "author": "GeWenbo (gewenbo.eth)",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  }
+}
