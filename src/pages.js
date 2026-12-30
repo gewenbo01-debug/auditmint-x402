@@ -139,7 +139,7 @@ export function renderHomePage() {
       <div style="display:flex;flex-wrap:wrap;gap:12px;margin-top:16px;">
         <a href="#tester" class="btn">Mint &amp; Verify Audit Chain Free</a>
         <a href="#kit" class="btn btn-ghost">Self-Host $19 Kit (${kit.filesCount} Files)</a>
-        <a href="https://psyverse.fun/pay?sku=sovereign-ai&amp;src=auditmint-x402#arsenal" class="btn btn-ghost" target="_blank" rel="noopener">Get All 104 Kits ($59)</a>
+        <a href="https://psyverse.fun/pay?sku=sovereign-ai&amp;src=auditmint-x402#arsenal" class="btn btn-ghost" target="_blank" rel="noopener">Get All 106 Kits ($59)</a>
       </div>
     </section>
 
@@ -195,7 +195,7 @@ export function renderHomePage() {
     </section>
 
     <section class="card" id="kit">
-      <h2>Self-Host the $19 AuditMint Compliance Kit (${kit.filesCount} MIT Files) — or Unlock All 104 Kits for $59</h2>
+      <h2>Self-Host the $19 AuditMint Compliance Kit (${kit.filesCount} MIT Files) — or Unlock All 106 Kits for $59</h2>
       <p>Includes <code>auditmint-core.mjs</code>, immutable PostgreSQL WORM trigger SQL, <code>verify-chain.mjs</code>, <code>audit-ci-gate.mjs</code>, GitHub Action PR gate, and self-tests. Pay <strong>$19 USDC/USDT</strong> on Base, Arbitrum, Polygon, Ethereum, or Optimism to <code>${esc(PAY_TO_ADDRESS)}</code> (<code>gewenbo.eth</code>).</p>
       <div class="grid" style="margin-bottom:12px;">
         <div>
@@ -353,7 +353,7 @@ export function renderGuidePage(guide) {
       ${fullFaqs.map((f) => `<h3>${esc(f.q)}</h3><p>${esc(f.a)}</p>`).join("\n      ")}
       <div style="margin-top:20px;display:flex;flex-wrap:wrap;gap:12px;">
         <a href="/#tester" class="btn">Test AuditMint Free →</a>
-        <a href="https://psyverse.fun/pay?sku=sovereign-ai&amp;src=auditmint-guide#arsenal" class="btn btn-ghost" target="_blank" rel="noopener">All 104 Kits ($59)</a>
+        <a href="https://psyverse.fun/pay?sku=sovereign-ai&amp;src=auditmint-guide#arsenal" class="btn btn-ghost" target="_blank" rel="noopener">All 106 Kits ($59)</a>
       </div>
     </article>
     <script type="application/ld+json">${appJsonLd}</script>
